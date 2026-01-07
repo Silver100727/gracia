@@ -1,7 +1,7 @@
 import React, { useState, useEffect, useRef } from "react";
 import { streamChat, checkAIStatus, getFallbackResponse } from "@/api/aiService";
 import { motion, AnimatePresence } from "framer-motion";
-import MessageBubble from "../components/assistant/MessageBubble";
+import MessageBubble from "../Components/assistant/MessageBubble";
 import {
   MessageCircle, Send, Loader2, Calendar, Leaf, Store, Map,
   Sparkles, RefreshCw, Wifi, WifiOff

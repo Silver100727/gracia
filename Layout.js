@@ -5,7 +5,7 @@ import {
   Home, Calendar, Leaf, Store, Map, Info, MessageCircle, Menu, X, User, LogIn, Shield
 } from "lucide-react";
 import { cn } from "@/lib/utils";
-import AIPersona from "./components/ai/AIPersona";
+import AIPersona from "./Components/ai/AIPersona";
 import { useQuery } from "@tanstack/react-query";
 import { api } from "@/api/localDataService";
 
@@ -225,6 +225,6 @@ export default function Layout({ children, currentPageName }) {
 
       {/* AI Persona - Floating Avatar */}
       <AIPersona currentPageName={currentPageName} />
-      </div>
-      );
-      }
+    </div>
+  );
+}

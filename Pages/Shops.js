@@ -2,7 +2,7 @@ import React, { useState } from "react";
 import { api } from "@/api/localDataService";
 import { useQuery } from "@tanstack/react-query";
 import { motion, AnimatePresence } from "framer-motion";
-import ShopCard from "../components/shared/ShopCard";
+import ShopCard from "../Components/shared/ShopCard";
 import { Store, Search, X, Coffee, ShoppingBag, Gift, Handshake } from "lucide-react";
 import { Input } from "@/components/ui/input";
 import { Badge } from "@/components/ui/badge";

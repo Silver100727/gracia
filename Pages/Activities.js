@@ -2,7 +2,7 @@ import React, { useState } from "react";
 import { api } from "@/api/localDataService";
 import { useQuery } from "@tanstack/react-query";
 import { motion, AnimatePresence } from "framer-motion";
-import ActivityCard from "../components/shared/ActivityCard";
+import ActivityCard from "../Components/shared/ActivityCard";
 import { Leaf, Search, X, TreePine, Baby, Bird, Wrench, Compass } from "lucide-react";
 import { Input } from "@/components/ui/input";
 import { Badge } from "@/components/ui/badge";
